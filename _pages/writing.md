@@ -13,7 +13,9 @@ I write about AI literacy pedagogy and classroom implementation, focusing on the
 
 Reflections on curriculum design, pedagogical experiments, and what is actually working or not working in my CS classroom as we navigate teaching programming alongside increasingly capable AI tools. I write about the misses as well as the hits, because the misses are usually the more useful post.
 
-**Recent:** [I Checked My Own Courses Against a New National Report and Found a Hole](https://willbumgardner.substack.com/) — scoring four course builds against the seven foundational competencies named in the 2026 National Academies consensus study, reading the lesson files rather than the unit titles. The full analysis behind that post is published as a [coverage matrix with its method and limits stated](https://willbumgardner.com/curriculum-portfolio/nasem-coverage.html).
+**Latest:** [The Idle Robot](https://willbumgardner.substack.com/p/the-idle-robot) — *Why physical computing can't cure compulsory indifference.*
+
+**Also:** [I Checked My Own Courses Against a New National Report and Found a Hole](https://willbumgardner.substack.com/p/i-checked-my-own-courses-against) — scoring four course builds against the seven foundational competencies named in the 2026 National Academies consensus study, reading the lesson files rather than the unit titles. The full analysis behind that post is published as a [coverage matrix with its method and limits stated](https://willbumgardner.com/curriculum-portfolio/nasem-coverage.html).
 
 ## Forthcoming
 

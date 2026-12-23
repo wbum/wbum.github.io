@@ -3,10 +3,10 @@ layout: archive
 title: "Confident and Wrong"
 permalink: /confident-and-wrong/
 author_profile: false
-excerpt: "A classroom-ready kit for teaching high school students to audit AI-generated code, built around a constructed artifact whose central defect nobody finds on the first pass."
+excerpt: "A classroom-ready kit for teaching high school students to audit AI-generated code, built around a constructed artifact whose central defect is easy to miss."
 ---
 
-<p style="font-size:1.15em; line-height:1.5; margin-top:-0.5em;">A classroom-ready kit for teaching high school students to audit AI-generated code, built around a constructed artifact whose central defect nobody finds on the first pass.</p>
+<p style="font-size:1.15em; line-height:1.5; margin-top:-0.5em;">A classroom-ready kit for teaching high school students to audit AI-generated code, built around a constructed artifact whose central defect is easy to miss.</p>
 
 There's a function in this kit that looks completely fine. It runs. It returns a number. It has input validation right at the top, the kind you'd tell a student to write. I wrote it to survive a first read. That's the whole job of it. I know where the bug is. I planted it. Yeah, that works. And about eighty percent of the time, it does. The other twenty it hands back garbage, confidently, and everybody downstream believes it.
 

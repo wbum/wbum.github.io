@@ -26,9 +26,9 @@ author:
   avatar           : "profile.png"
   name             : "Will Bumgardner"
   pronouns         : "he/him"  
-  bio              : "CS educator designing curriculum for AI literacy and academic integrity | Lyon County School District | Doctoral candidate researching AI pedagogy"
+  bio              : "Computer science teacher and curriculum designer working on AI literacy. PhD student in computer science."
   location         : "Nevada"
-  employer         : "Lyon County School District"
+  employer         : # Left blank on purpose: the sidebar sits beside professional-services copy. The CV lists the employer.
   uri              : # URL
   email            : # "none@example.org" 
 
@@ -57,7 +57,7 @@ author:
 
   # Social media
   artstation       : # Username
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : # Username, e.g. name.bsky.social (blank hides the link)
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
@@ -66,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : "https://www.linkedin.com/in/williambumgardner/"
+  linkedin         : "williambumgardner"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username

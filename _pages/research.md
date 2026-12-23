@@ -7,7 +7,7 @@ author_profile: true
 
 ## Doctoral Research
 
-I'm a doctoral candidate at National University, working toward a **design-based research** study of AI literacy pedagogy in secondary computer science.
+I'm a PhD student in computer science at National University, working toward a **design-based research** study of AI literacy pedagogy in secondary computer science.
 
 The shape: build and iterate an AI literacy unit inside a running high school CS course, then consolidate what the design cycles teach into principles that transfer. The intended contribution is the validated design principles under a rural single-teacher constraint, not the unit itself. The methodology is not settled until my committee meets in 2027, so read that as the direction rather than a finished claim.
 
@@ -17,7 +17,7 @@ The shape: build and iterate an AI literacy unit inside a running high school CS
 - Assessment design in AI-augmented learning environments
 - What AI literacy instruction looks like when one teacher is the entire CS department
 
-**Timeline:** Dissertation proposal in progress. Committee formation June 2027, defense targeted December 2027.
+**Timeline:** Dissertation proposal in progress. Committee formation June 2027.
 
 ORCID: [0009-0001-4704-3601](https://orcid.org/0009-0001-4704-3601)
 
@@ -37,4 +37,4 @@ ORCID: [0009-0001-4704-3601](https://orcid.org/0009-0001-4704-3601)
 
 ---
 
-**Interested in collaboration or want to learn more?** Contact me to discuss my research.
+**Interested in collaboration or want to learn more?** [Email me](mailto:nvedugator@gmail.com) to discuss my research.

@@ -22,7 +22,7 @@ Design-based research on AI literacy pedagogy in secondary computer science. Com
 
 **Computer Science Teacher** — Dayton High School, Lyon County School District, NV · 2019–Present
 
-- Own the design, rigor, and standards alignment of five CS pathways end to end: AP Computer Science Principles, Advanced CS I, Computer Engineering Technology, Digital Game Development, and Web Development & Design.
+- Own the design, rigor, and standards alignment of five CS pathways end to end: AP Computer Science Principles, Advanced CS I, Computer Education Technology, Digital Game Development, and Web Development & Design.
 - Author all curriculum, formative and summative assessment, scoring materials, and teacher-facing documentation in-house. Technical instruction spans Python, JavaScript, C#, p5.js, and web fundamentals.
 - Run formal audit-and-revision cycles against learning outcomes and external standards; conduct crosswalk analyses comparing commercial CS curricula to Nevada CTE standards, informing course sequencing and articulation decisions.
 - Serve as the school's primary CS pathway lead for CTE standards compliance, pathway documentation, and program reporting.
@@ -53,8 +53,13 @@ Design-based research on AI literacy pedagogy in secondary computer science. Com
 
 **"Distrust the Machine: A Four-Phase AI Literacy Scaffold in High School CS"** — ACM *Inroads*. Accepted October 2026, forthcoming.
 
+## Presentations
+
+**"Debugging AI: Teaching Critical Evaluation in the CS Classroom"** — ACT Regional Conference, Las Vegas. Accepted, scheduled for February 5, 2027.
+
 ## Credentials & Service
 
+- **Google for Education Certified Trainer** · 2026–present.
 - **AP Computer Science Principles Reader**, College Board · 2020–present. Annual scoring calibration and rubric application alongside practicing educators.
 - Secondary instructor representative, **Nevada Digital Game Development Standards Committee** · 2019–2020. Cross-organizational state CTE standards development with postsecondary and industry participants.
 - Nevada 7–12 Computer Science Teaching Credential; Nevada 5–9 Mathematics Teaching Credential. **Licensed in Nevada since 2012.**

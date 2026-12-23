@@ -12,7 +12,7 @@ There's a function in this kit that looks completely fine. It runs. It returns a
 
 The defect is that `typeof NaN` is `"number"` in JavaScript. So the guard clause that is supposed to reject bad input waves it straight through. If you happen to know that piece of trivia, you will find it in ninety seconds. If you don't, you can stare at it all period. I think that's the part that actually got me. It isn't a hard bug. It is a bug I could only find because I already knew something, and I'm not sure I would have known it at twenty-two. So the confident wrong answer becomes the answer for whoever did not have that piece. That is most of my students, working with a tool that is fluent and fast and never tells them when it's guessing.
 
-So I quit trying to block the tools. I tried that first, honestly, and I'm not proud of it. What I built instead is the thing I actually needed. It is not a lecture about AI. It's an activity where students fail first, in front of each other, and then you hand them a protocol for what to do next. I run it with my own kids in November. The failing has to be real or none of it works, and I don't think you can get that off a slide, which is why I'm selling you the activity instead of a recording of me describing the activity.
+So I quit trying to block the tools. I tried that first, honestly, and I'm not proud of it. What I built instead is the thing I actually needed. It is not a lecture about AI. It's an activity where students fail first, in front of each other, and then you hand them a protocol for what to do next. I ran it with my own kids in November. The failing has to be real or none of it works, and I don't think you can get that off a slide, which is why I'm selling you the activity instead of a recording of me describing the activity.
 
 ## What's in it
 
@@ -44,7 +44,7 @@ I wrote it for high school computer science, not for AP. My kids are in an intro
 
 ## The honest part
 
-Here's the honest part. It isn't finished. I get the student work out of a November classroom run, and I record the facilitation guide in January, so this goes live early in 2027. I'm not going to sell you a protocol with no student work behind it. I'd rather say that now than after you've paid me. That is the thing I keep running into. It is probably half the reason I built any of this in the first place.
+Here's the honest part. It isn't finished. I ran it in my classroom in November. I still have to put the student work together, and I record the facilitation guide in January, so this goes live early in 2027. I'm not going to sell you a protocol with no student work behind it. I'd rather say that now than after you've paid me. That is the thing I keep running into. It is probably half the reason I built any of this in the first place.
 
 If you want it when it is out, drop your email below and I'll tell you. That is genuinely all I will use it for. Meanwhile [my code is on GitHub](https://github.com/wbum) and [my curriculum work](/curriculum/) is up on the portfolio. Take any of it. I mean that.
 

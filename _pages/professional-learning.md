@@ -2,7 +2,7 @@
 layout: archive
 title: "Professional Learning & Consulting"
 permalink: /professional-learning/
-author_profile: false
+author_profile: true
 excerpt: "Virtual professional learning on AI literacy, plus curriculum development and standards audits, from a working high school computer science teacher."
 ---
 
